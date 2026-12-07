@@ -3,4 +3,4 @@
 
 const nombreUsuario = prompt("Escribe tu nombre");
 
-console.log("Hola " {nombreUsuario});
+console.log(`Hola ${nombreUsuario}`);
