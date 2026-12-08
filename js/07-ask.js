@@ -12,4 +12,3 @@ if (num1 >= num2 && num1 >= num3) {
     alert("El numero mayor es: " + num3);
 }
 
-document.write("Hello World");
